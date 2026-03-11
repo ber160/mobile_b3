@@ -49,8 +49,8 @@ fun MessageCard(msg: Message) {
     // Add padding around our message
     Row(modifier = Modifier.padding(all = 8.dp)) {
         Image(
-            painter = painterResource(R.drawable.profile_picture),
-            contentDescription = "Contact profile picture",
+            painter = painterResource(R.drawable.download),
+            contentDescription = "foto do if",
             modifier = Modifier
                 // Set image size to 40 dp
                 .size(40.dp)
